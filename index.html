@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Open Games Five</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7f2;
+        --ink: #1f2933;
+        --muted: #5f6b76;
+        --line: #c9d3c5;
+        --accent: #1f7a6b;
+        --accent-strong: #14584e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+
+      main {
+        width: min(960px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 24px;
+        margin-bottom: 28px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(2rem, 7vw, 4rem);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0;
+        max-width: 680px;
+        color: var(--muted);
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .game-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .game-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 64px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 16px;
+        color: var(--ink);
+        background: #ffffff;
+        text-decoration: none;
+      }
+
+      .game-link:hover,
+      .game-link:focus-visible {
+        border-color: var(--accent);
+        outline: none;
+      }
+
+      .game-name {
+        font-weight: 700;
+      }
+
+      .play {
+        color: var(--accent-strong);
+        font-size: 0.9rem;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Open Games Five</h1>
+        <p>Five browser games copied from opengamesorg/open-games.org. Select a game to open its original HTML entry point.</p>
+      </header>
+
+      <ul class="game-list" aria-label="Games">
+        <li>
+          <a class="game-link" href="brick-breaker/index.html">
+            <span class="game-name">Brick Breaker</span>
+            <span class="play">Play</span>
+          </a>
+        </li>
+        <li>
+          <a class="game-link" href="ghost-escape/index.html">
+            <span class="game-name">Ghost Escape</span>
+            <span class="play">Play</span>
+          </a>
+        </li>
+        <li>
+          <a class="game-link" href="high-school-stories/index.html">
+            <span class="game-name">High School Stories</span>
+            <span class="play">Play</span>
+          </a>
+        </li>
+        <li>
+          <a class="game-link" href="space-shooter/index.html">
+            <span class="game-name">Space Shooter</span>
+            <span class="play">Play</span>
+          </a>
+        </li>
+        <li>
+          <a class="game-link" href="temple-exploration/index.html">
+            <span class="game-name">Temple Exploration</span>
+            <span class="play">Play</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
